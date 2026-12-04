@@ -5,7 +5,7 @@ This C program implements the First Fit memory allocation technique. It allocate
 
 ## Screenshot
 
-![First Fit Output](screenshots/1.png)
+![First Fit Output](screenshots/2.png)
 
 ## Result
 Successfully implemented First Fit Memory Allocation in C.
