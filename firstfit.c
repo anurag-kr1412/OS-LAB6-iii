@@ -49,7 +49,7 @@ int main()
     }
 
     // Display allocation details
-   printf("\n%-12s %-14s %-12s %-14s %-10s",
+printf("\n%-12s %-14s %-12s %-14s %-10s",
        "Process No", "Process Size", "Block No", "Block Size", "Fragment");
 
 for(i = 0; i < pno; i++)
@@ -57,17 +57,15 @@ for(i = 0; i < pno; i++)
     if(flags[i] == 1)
     {
         printf("\n%-12d %-14d %-12d %-14d %-10d",
-               i + 1, psize[i], allocation[i] + 1,
+               i+1, psize[i], allocation[i]+1,
                bsize[allocation[i]],
                bsize[allocation[i]] - psize[i]);
     }
     else
     {
         printf("\n%-12d %-14d %-12d %-14d %-10d",
-               i + 1, psize[i], 0, 0, 0);
+               i+1, psize[i], 0, 0, 0);
     }
-
 }
-
 return 0;
 }
